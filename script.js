@@ -8,11 +8,11 @@ const messages = [
 "estoy loko por ti 😵‍💫❤️🥰",
 "Sin ti estoy perdido 🥺",
 "Llevo perdido un largo tiempo ⌛😵‍💫🥺",
-"Gracias por estar en mi vida ☀️",
+"Te extraño tanto 😔",
 "Tu sonrisa me ilumina 💫",
 "Mi corazon es tuyo 💘",
 "Eres lo mejor que me ha pasado 😍",
-"Nunca te traicionare 🙅"
+"Siempre te pienso 😪❤️"
 ];
 
 function createTextBubble(){
